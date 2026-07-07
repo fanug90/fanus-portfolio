@@ -1,0 +1,119 @@
+@if (project(); as project) {
+  <article class="project-detail">
+    <header class="project-hero">
+      <a class="back-link" routerLink="/" fragment="projects">Back to projects</a>
+      <div class="project-hero__grid">
+        <div>
+          <p class="eyebrow">Project Case Study</p>
+          <h1>{{ project.title }}</h1>
+          <p>{{ project.overview }}</p>
+          <div class="hero__actions">
+            <a class="button button--primary" [href]="project.liveUrl" target="_blank" rel="noreferrer">Live Demo</a>
+            <a class="button button--secondary" [href]="project.githubUrl" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+        <img [src]="project.screenshotUrl" [alt]="project.title + ' screenshot placeholder'" />
+      </div>
+    </header>
+
+    <div class="detail-layout">
+      <section class="detail-section">
+        <h2>Overview</h2>
+        <p>{{ project.overview }}</p>
+      </section>
+
+      <section class="detail-section detail-section--two">
+        <div>
+          <h2>Problem</h2>
+          <p>{{ project.problem }}</p>
+        </div>
+        <div>
+          <h2>Solution</h2>
+          <p>{{ project.solution }}</p>
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <h2>Architecture Diagram</h2>
+        <div class="architecture-placeholder" role="img" [attr.aria-label]="project.title + ' architecture diagram placeholder'">
+          <span>Angular Client</span>
+          <span>API Gateway</span>
+          <span>Domain Services</span>
+          <span>Database / Cache</span>
+        </div>
+      </section>
+
+      <section class="detail-section detail-section--two">
+        <div>
+          <h2>Features</h2>
+          <ul class="check-list">
+            @for (feature of project.features; track feature) {
+              <li>{{ feature }}</li>
+            }
+          </ul>
+        </div>
+        <div>
+          <h2>Tech Stack</h2>
+          <div class="badge-list">
+            @for (technology of project.techStack; track technology) {
+              <span class="badge">{{ technology }}</span>
+            }
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-section detail-section--two">
+        <div>
+          <h2>Challenges</h2>
+          <ul class="check-list">
+            @for (challenge of project.challenges; track challenge) {
+              <li>{{ challenge }}</li>
+            }
+          </ul>
+        </div>
+        <div>
+          <h2>Lessons Learned</h2>
+          <ul class="check-list">
+            @for (lesson of project.lessons; track lesson) {
+              <li>{{ lesson }}</li>
+            }
+          </ul>
+        </div>
+      </section>
+
+      <section class="detail-section">
+        <h2>Screenshots Gallery</h2>
+        <div class="gallery-grid">
+          @for (image of project.gallery; track image) {
+            <img [src]="image" [alt]="project.title + ' gallery placeholder'" loading="lazy" />
+          }
+        </div>
+      </section>
+
+      <section class="detail-section detail-section--two">
+        <div>
+          <h2>API Section</h2>
+          <ul class="check-list">
+            @for (note of project.apiNotes; track note) {
+              <li>{{ note }}</li>
+            }
+          </ul>
+        </div>
+        <div>
+          <h2>Database Design</h2>
+          <ul class="check-list">
+            @for (note of project.databaseNotes; track note) {
+              <li>{{ note }}</li>
+            }
+          </ul>
+        </div>
+      </section>
+    </div>
+  </article>
+} @else {
+  <section class="section not-found">
+    <p class="eyebrow">Project not found</p>
+    <h1>This case study placeholder does not exist.</h1>
+    <a class="button button--primary" routerLink="/" fragment="projects">Back to projects</a>
+  </section>
+}

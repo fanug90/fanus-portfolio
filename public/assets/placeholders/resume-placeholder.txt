@@ -1,0 +1,6 @@
+Replace this file with your real resume PDF.
+
+Suggested filename:
+your-name-resume.pdf
+
+Update src/app/core/services/portfolio-data.service.ts after replacing the file.

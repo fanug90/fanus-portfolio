@@ -1,0 +1,35 @@
+<section id="about" class="section section--split">
+  <app-section-heading
+    eyebrow="About"
+    title="Engineering judgment with product taste."
+    description="I enjoy building systems that make hard workflows feel simple: reliable APIs, maintainable frontends, and architecture that helps teams move without losing quality."
+  />
+
+  <div class="about-grid" @fadeUp>
+    <div class="about-summary">
+      <div class="metric">
+        <strong>5+</strong>
+        <span>Years experience placeholder</span>
+      </div>
+      <p>
+        My work sits at the intersection of backend reliability and product-facing detail. I care about
+        clear module boundaries, readable domain logic, accessible interfaces, and deployment paths that
+        teams can trust.
+      </p>
+      <p>
+        I am especially drawn to scalable backend systems, clean architecture, and full-stack products
+        where a thoughtful API and a calm interface make each other stronger.
+      </p>
+    </div>
+
+    <ol class="compact-timeline" aria-label="Professional development timeline">
+      @for (item of timeline(); track item.label) {
+        <li>
+          <span>{{ item.label }}</span>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </li>
+      }
+    </ol>
+  </div>
+</section>

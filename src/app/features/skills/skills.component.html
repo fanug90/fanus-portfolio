@@ -1,0 +1,21 @@
+<section id="skills" class="section">
+  <app-section-heading
+    eyebrow="Skills"
+    title="A practical full-stack toolkit."
+    description="Grouped by the decisions engineering teams actually need to make: product UI, service design, data, delivery, and architecture."
+  />
+
+  <div class="card-grid card-grid--skills" @fadeUp>
+    @for (category of skills(); track category.title) {
+      <article class="skill-card">
+        <h3>{{ category.title }}</h3>
+        <p>{{ category.summary }}</p>
+        <div class="badge-list" [attr.aria-label]="category.title + ' skills'">
+          @for (skill of category.skills; track skill) {
+            <span class="badge">{{ skill }}</span>
+          }
+        </div>
+      </article>
+    }
+  </div>
+</section>

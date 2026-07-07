@@ -1,0 +1,44 @@
+<header class="site-header">
+  <a class="brand" routerLink="/" fragment="home" aria-label="Go to home" (click)="closeMenu()">
+    <span class="brand__mark" aria-hidden="true">{{ initials() }}</span>
+    <span class="brand__text">{{ profile().name }}</span>
+  </a>
+
+  <button
+    class="nav-toggle"
+    type="button"
+    aria-label="Toggle navigation menu"
+    [attr.aria-expanded]="isMenuOpen()"
+    aria-controls="primary-navigation"
+    (click)="toggleMenu()"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav
+    id="primary-navigation"
+    class="site-nav"
+    [class.site-nav--open]="isMenuOpen()"
+    aria-label="Primary navigation"
+  >
+    @for (item of navItems; track item.fragment) {
+      <a routerLink="/" [fragment]="item.fragment" class="site-nav__link" (click)="closeMenu()">
+        {{ item.label }}
+      </a>
+    }
+  </nav>
+</header>
+
+<main>
+  <router-outlet />
+</main>
+
+<footer class="site-footer">
+  <div>
+    <p>&copy; {{ currentYear }} {{ profile().name }}. All rights reserved.</p>
+    <p>Built with Angular, TypeScript, and SCSS.</p>
+  </div>
+  <app-social-links [links]="socialLinks()" />
+</footer>

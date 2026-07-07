@@ -1,0 +1,44 @@
+<section id="contact" class="section section--split">
+  <app-section-heading
+    eyebrow="Contact"
+    title="Let's build something reliable."
+    description="The form is frontend-only by design. Wire it to your preferred backend, serverless function, or email provider when you are ready."
+  />
+
+  <div class="contact-layout" @fadeUp>
+    <aside class="contact-panel">
+      <h3>Contact details</h3>
+      <a [href]="'mailto:' + profile().email">{{ profile().email }}</a>
+      <p>{{ profile().location }}</p>
+      <app-social-links [links]="socialLinks()" />
+    </aside>
+
+    <form class="contact-form" [formGroup]="form" (ngSubmit)="markSubmitted()" novalidate>
+      <label>
+        <span>Name</span>
+        <input type="text" formControlName="name" autocomplete="name" required />
+      </label>
+      @if (form.controls.name.invalid && form.controls.name.touched) {
+        <p class="field-error">Please enter your name.</p>
+      }
+
+      <label>
+        <span>Email</span>
+        <input type="email" formControlName="email" autocomplete="email" required />
+      </label>
+      @if (form.controls.email.invalid && form.controls.email.touched) {
+        <p class="field-error">Please enter a valid email address.</p>
+      }
+
+      <label>
+        <span>Message</span>
+        <textarea formControlName="message" rows="6" required></textarea>
+      </label>
+      @if (form.controls.message.invalid && form.controls.message.touched) {
+        <p class="field-error">Please add a message of at least 20 characters.</p>
+      }
+
+      <button class="button button--primary" type="submit" [disabled]="form.invalid">Send Message</button>
+    </form>
+  </div>
+</section>

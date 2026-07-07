@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">API design placeholder</title>
+  <desc id="desc">Dark API contract and endpoint placeholder.</desc>
+  <rect width="960" height="600" fill="#0b0f19"/>
+  <rect x="70" y="70" width="820" height="460" rx="8" fill="#111827" stroke="#334155"/>
+  <path d="M130 140h250M130 206h700M130 260h620M130 314h680M130 368h520M130 422h640" stroke="#94a3b8" stroke-width="14" stroke-linecap="round" opacity=".62"/>
+  <path d="M130 140h96M130 206h138M130 260h86M130 314h118" stroke="#34d399" stroke-width="14" stroke-linecap="round"/>
+  <text x="130" y="492" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">API Contract Placeholder</text>
+</svg>

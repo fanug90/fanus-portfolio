@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Commerce operations screenshot placeholder</title>
+  <desc id="desc">Dark dashboard placeholder with order and inventory panels.</desc>
+  <rect width="960" height="600" fill="#0b0f19"/>
+  <rect x="48" y="48" width="864" height="504" rx="8" fill="#111827" stroke="#334155"/>
+  <rect x="88" y="92" width="220" height="416" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="344" y="92" width="528" height="120" rx="8" fill="#1e293b"/>
+  <rect x="344" y="244" width="250" height="264" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="622" y="244" width="250" height="264" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <path d="M382 168h180M382 132h320M382 290h160M382 330h128M660 290h154M660 330h120" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round" opacity=".72"/>
+  <path d="M128 132h116M128 182h96M128 232h132M128 282h88" stroke="#94a3b8" stroke-width="12" stroke-linecap="round" opacity=".58"/>
+  <circle cx="804" cy="152" r="32" fill="#34d399" opacity=".88"/>
+  <text x="88" y="540" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Commerce Platform</text>
+</svg>

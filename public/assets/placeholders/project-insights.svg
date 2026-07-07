@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Developer insights screenshot placeholder</title>
+  <desc id="desc">Dark analytics dashboard placeholder with metrics and chart panels.</desc>
+  <rect width="960" height="600" fill="#0b0f19"/>
+  <rect x="48" y="48" width="864" height="504" rx="8" fill="#111827" stroke="#334155"/>
+  <rect x="88" y="96" width="176" height="116" rx="8" fill="#1e293b"/>
+  <rect x="288" y="96" width="176" height="116" rx="8" fill="#1e293b"/>
+  <rect x="488" y="96" width="176" height="116" rx="8" fill="#1e293b"/>
+  <rect x="688" y="96" width="176" height="116" rx="8" fill="#1e293b"/>
+  <rect x="88" y="252" width="500" height="256" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="624" y="252" width="240" height="256" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <path d="M130 438 212 360l74 42 92-102 76 72 88-96" fill="none" stroke="#34d399" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 150h80M332 150h78M532 150h72M732 150h76M660 306h156M660 352h126M660 398h142" stroke="#cbd5e1" stroke-width="13" stroke-linecap="round" opacity=".68"/>
+  <text x="88" y="540" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Developer Insights</text>
+</svg>

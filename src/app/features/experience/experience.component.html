@@ -1,0 +1,31 @@
+<section id="experience" class="section section--split">
+  <app-section-heading
+    eyebrow="Experience"
+    title="Recent roles and responsibilities."
+    description="A concise timeline for recruiters and hiring managers. Replace the placeholders with measurable outcomes from your actual roles."
+  />
+
+  <div class="experience-timeline" @fadeUp>
+    @for (experience of experiences(); track experience.company) {
+      <article class="experience-item">
+        <div class="experience-item__meta">
+          <span>{{ experience.duration }}</span>
+          <strong>{{ experience.company }}</strong>
+        </div>
+        <div class="experience-item__body">
+          <h3>{{ experience.position }}</h3>
+          <ul>
+            @for (responsibility of experience.responsibilities; track responsibility) {
+              <li>{{ responsibility }}</li>
+            }
+          </ul>
+          <div class="badge-list">
+            @for (technology of experience.technologies; track technology) {
+              <span class="badge">{{ technology }}</span>
+            }
+          </div>
+        </div>
+      </article>
+    }
+  </div>
+</section>

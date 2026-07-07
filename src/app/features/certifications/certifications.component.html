@@ -1,0 +1,20 @@
+<section id="certifications" class="section">
+  <app-section-heading
+    eyebrow="Certifications"
+    title="Credentials and continued learning."
+    description="Use these cards for cloud, backend, Angular, security, or architecture credentials that reinforce your target role."
+  />
+
+  <div class="card-grid card-grid--certifications" @fadeUp>
+    @for (certification of certifications(); track certification.title) {
+      <article class="cert-card">
+        <span>{{ certification.year }}</span>
+        <h3>{{ certification.title }}</h3>
+        <p>{{ certification.organization }}</p>
+        <a class="button button--ghost button--small" [href]="certification.credentialUrl" target="_blank" rel="noreferrer">
+          Credential
+        </a>
+      </article>
+    }
+  </div>
+</section>

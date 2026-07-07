@@ -1,0 +1,26 @@
+<section id="home" class="hero section" aria-labelledby="hero-title">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__content" @fadeUp>
+    <div class="hero__copy">
+      <p class="eyebrow">Available for senior full-stack roles</p>
+      <h1 id="hero-title">{{ profile().name }}</h1>
+      <p class="hero__role">{{ profile().role }}</p>
+      <p class="hero__intro">{{ profile().introduction }}</p>
+
+      <div class="hero__actions" aria-label="Primary actions">
+        <a class="button button--primary" routerLink="/" fragment="projects">View Projects</a>
+        <a class="button button--secondary" [href]="profile().resumeUrl" download>Download Resume</a>
+      </div>
+
+      <app-social-links [links]="socialLinks()" />
+    </div>
+
+    <figure class="profile-card" aria-label="Profile image placeholder">
+      <img [src]="profile().profileImageUrl" [alt]="profile().name + ' profile placeholder'" />
+      <figcaption>
+        <span>{{ profile().location }}</span>
+        <strong>Clean architecture. Scalable systems. Thoughtful UI.</strong>
+      </figcaption>
+    </figure>
+  </div>
+</section>

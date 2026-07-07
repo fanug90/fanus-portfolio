@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Learning API screenshot placeholder</title>
+  <desc id="desc">Dark backend architecture placeholder for a learning management API.</desc>
+  <rect width="960" height="600" fill="#0b0f19"/>
+  <rect x="48" y="48" width="864" height="504" rx="8" fill="#111827" stroke="#334155"/>
+  <rect x="110" y="128" width="210" height="118" rx="8" fill="#1e293b" stroke="#334155"/>
+  <rect x="374" y="128" width="210" height="118" rx="8" fill="#1e293b" stroke="#334155"/>
+  <rect x="638" y="128" width="210" height="118" rx="8" fill="#1e293b" stroke="#334155"/>
+  <rect x="242" y="336" width="210" height="118" rx="8" fill="#0f172a" stroke="#334155"/>
+  <rect x="506" y="336" width="210" height="118" rx="8" fill="#0f172a" stroke="#334155"/>
+  <path d="M320 187h54M584 187h54M479 246v90M347 336l132-90 132 90" stroke="#34d399" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M152 176h126M416 176h126M680 176h126M284 384h126M548 384h126" stroke="#cbd5e1" stroke-width="13" stroke-linecap="round" opacity=".7"/>
+  <text x="88" y="540" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Learning Management API</text>
+</svg>
