@@ -2,10 +2,9 @@
   <app-section-heading
     eyebrow="Contact"
     title="Let's build something reliable."
-    description="The form is frontend-only by design. Wire it to your preferred backend, serverless function, or email provider when you are ready."
   />
 
-  <div class="contact-layout" @fadeUp>
+  <div class="contact-layout fade-up-enter">
     <aside class="contact-panel">
       <h3>Contact details</h3>
       <a [href]="'mailto:' + profile().email">{{ profile().email }}</a>

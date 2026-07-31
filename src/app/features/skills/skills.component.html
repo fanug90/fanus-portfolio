@@ -1,12 +1,26 @@
 <section id="skills" class="section">
   <app-section-heading
     eyebrow="Skills"
-    title="A practical full-stack toolkit."
-    description="Grouped by the decisions engineering teams actually need to make: product UI, service design, data, delivery, and architecture."
+    title="Angular and Spring Boot, backed by a full-stack toolkit."
+    description="Angular and Spring Boot are my core specialization end to end. The categories below round out the data, delivery, architecture, and quality practices I bring to every feature."
   />
 
-  <div class="card-grid card-grid--skills" @fadeUp>
-    @for (category of skills(); track category.title) {
+  <div class="card-grid card-grid--featured fade-up-enter">
+    @for (category of featuredSkills(); track category.title) {
+      <article class="skill-card skill-card--featured">
+        <h3>{{ category.title }}</h3>
+        <p>{{ category.summary }}</p>
+        <div class="badge-list" [attr.aria-label]="category.title + ' skills'">
+          @for (skill of category.skills; track skill) {
+            <span class="badge badge--featured">{{ skill }}</span>
+          }
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="card-grid card-grid--skills fade-up-enter">
+    @for (category of otherSkills(); track category.title) {
       <article class="skill-card">
         <h3>{{ category.title }}</h3>
         <p>{{ category.summary }}</p>

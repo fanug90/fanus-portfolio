@@ -19,7 +19,7 @@ export interface SocialLink {
 export interface TimelineItem {
   readonly label: string;
   readonly title: string;
-  readonly description: string;
+  // readonly description: string;
 }
 
 export interface SkillCategory {
@@ -58,7 +58,13 @@ export interface Project {
 
 export interface Certification {
   readonly title: string;
-  readonly organization: string;
+  readonly Issuer: string;
   readonly year: string;
   readonly credentialUrl: string;
+}
+export interface SkillCategory {
+  readonly title: string;
+  readonly summary: string;
+  readonly skills: readonly string[];
+  readonly featured?: boolean;
 }

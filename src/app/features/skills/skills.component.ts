@@ -1,5 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
-import { fadeUpAnimation } from '../../animations/fade-up.animation';
+import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { PortfolioDataService } from '../../core/services/portfolio-data.service';
 import { SectionHeadingComponent } from '../../shared/components/section-heading/section-heading.component';
 
@@ -7,11 +6,12 @@ import { SectionHeadingComponent } from '../../shared/components/section-heading
   selector: 'app-skills',
   imports: [SectionHeadingComponent],
   templateUrl: './skills.component.html',
-  animations: [fadeUpAnimation],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class SkillsComponent {
   private readonly data = inject(PortfolioDataService);
 
   readonly skills = this.data.skills;
+  readonly featuredSkills = computed(() => this.skills().filter((category) => category.featured));
+  readonly otherSkills = computed(() => this.skills().filter((category) => !category.featured));
 }

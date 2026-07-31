@@ -5,7 +5,7 @@
     description="Each project card leads to a detailed case study with architecture notes, API thinking, database design placeholders, challenges, and lessons learned."
   />
 
-  <div class="project-grid" @fadeUp>
+  <div class="project-grid fade-up-enter">
     @for (project of projects(); track project.slug) {
       <article class="project-card">
         <a class="project-card__image" [routerLink]="['/projects', project.slug]" [attr.aria-label]="'View details for ' + project.title">

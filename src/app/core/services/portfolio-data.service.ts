@@ -10,50 +10,72 @@ import {
 } from '../../models/portfolio.models';
 
 const profile: Profile = {
-  name: 'Your Name',
+  name: 'Fanus Ghawaria',
   role: 'Full Stack Software Engineer',
-  location: 'Remote / Your City',
-  email: 'hello@example.com',
+  location: 'Remote / Addis Ababa, Ethiopia',
+  email: 'Fanusg90@gmail.com',
   introduction:
     'I design and build reliable full-stack systems with a focus on clean architecture, scalable APIs, and polished product experiences.',
   resumeUrl: '/assets/placeholders/resume-placeholder.txt',
-  profileImageUrl: '/assets/placeholders/profile-placeholder.svg',
+  profileImageUrl: '/assets/placeholders/profile_image.png',
 };
 
 const socialLinks: readonly SocialLink[] = [
-  { label: 'GitHub', url: 'https://github.com/your-username', kind: 'github' },
-  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/your-profile', kind: 'linkedin' },
-  { label: 'Email', url: 'mailto:hello@example.com', kind: 'email' },
+  { label: 'GitHub', url: 'https://github.com/fanug90', kind: 'github' },
+  {
+    label: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/fanus-gebrehawaria-65716027a',
+    kind: 'linkedin',
+  },
+  { label: 'Email', url: 'mailto:Fanusg90@gmail.com', kind: 'email' },
 ];
 
-const aboutTimeline: readonly TimelineItem[] = [
-  {
-    label: 'Foundation',
-    title: 'Backend-first engineering discipline',
-    description: 'Built a strong base in Java, relational data modeling, APIs, and service boundaries.',
-  },
-  {
-    label: 'Product',
-    title: 'Frontend systems with Angular',
-    description: 'Moved closer to the user by crafting maintainable, accessible interfaces with TypeScript.',
-  },
-  {
-    label: 'Scale',
-    title: 'Architecture for growing teams',
-    description: 'Focused on clean architecture, observability, automation, and resilient deployment flows.',
-  },
-];
+// const aboutTimeline: readonly TimelineItem[] = [
+//   {
+//     label: 'Foundation',
+//     title: 'Spring Boot & backend architecture',
+//   },
+//   {
+//     label: 'Specialization',
+//     title: 'Angular front-to-back ownership',
+//   },
+
+//   {
+//     label: 'Leadership',
+//     title: 'Full-stack architecture & mentorship',
+//   },
+// ];
 
 const skills: readonly SkillCategory[] = [
   {
-    title: 'Backend',
-    summary: 'Production-ready APIs and service boundaries.',
-    skills: ['Java', 'Spring Boot', 'Microservices', 'REST', 'GraphQL'],
+    title: 'Angular',
+    summary: 'Typed, reactive, high-performance frontend applications.',
+    skills: [
+      'Angular',
+      'TypeScript',
+      'RxJS',
+      'Signals',
+      'Standalone Components',
+      'Angular Router',
+      'Reactive Forms',
+      'NgRx',
+    ],
+    featured: true,
   },
   {
-    title: 'Frontend',
-    summary: 'Accessible, typed, high-performance interfaces.',
-    skills: ['Angular', 'TypeScript', 'RxJS', 'HTML', 'SCSS'],
+    title: 'Spring Boot',
+    summary: 'Production-grade Java services and API design.',
+    skills: [
+      'Java',
+      'Spring Boot',
+      'Spring MVC',
+      'Spring Data JPA',
+      'Spring Security',
+      'Spring Cloud',
+      'Hibernate',
+      'REST APIs',
+    ],
+    featured: true,
   },
   {
     title: 'Databases',
@@ -63,12 +85,17 @@ const skills: readonly SkillCategory[] = [
   {
     title: 'Cloud & DevOps',
     summary: 'Reliable delivery and repeatable environments.',
-    skills: ['Docker', 'GitHub Actions'],
+    skills: ['Docker', 'Kubernetes', 'AWS', 'GitHub Actions', 'CI/CD'],
   },
   {
     title: 'Architecture',
     summary: 'Maintainable systems designed for change.',
-    skills: ['DDD', 'Clean Architecture', 'SOLID', 'TDD', 'Event Driven Design'],
+    skills: ['DDD', 'Clean Architecture', 'SOLID', 'Microservices', 'Event Driven Design'],
+  },
+  {
+    title: 'Testing & Tooling',
+    summary: 'Engineering discipline behind every feature shipped.',
+    skills: ['JUnit', 'Mockito', 'Jasmine & Karma', 'TDD', 'Git', 'Postman'],
   },
 ];
 
@@ -252,20 +279,20 @@ const projects: readonly Project[] = [
 
 const certifications: readonly Certification[] = [
   {
-    title: 'Professional Certification Placeholder',
-    organization: 'Cloud / Vendor Organization',
-    year: '2026',
-    credentialUrl: 'https://example.com',
+    title: ' Java SpringFramework 6 with SpringBoot 3',
+    Issuer: 'Udemy',
+    year: '2024',
+    credentialUrl: 'https://www.udemy.com/certificate/UC-0e3f1c5b-7d4e-4a2f-a9b6-8c1e5f3e2d1a/',
   },
   {
-    title: 'Java Backend Certification Placeholder',
-    organization: 'Technology Organization',
+    title: 'Android Fundamentals for Developers',
+    Issuer: 'Udacity',
     year: '2025',
     credentialUrl: 'https://example.com',
   },
   {
-    title: 'Angular Certification Placeholder',
-    organization: 'Frontend Organization',
+    title: 'Programming Fundamentals',
+    Issuer: 'Udacity',
     year: '2024',
     credentialUrl: 'https://example.com',
   },
@@ -275,7 +302,7 @@ const certifications: readonly Certification[] = [
 export class PortfolioDataService {
   readonly profile = signal(profile);
   readonly socialLinks = signal(socialLinks);
-  readonly aboutTimeline = signal(aboutTimeline);
+  // readonly aboutTimeline = signal(aboutTimeline);
   readonly skills = signal(skills);
   readonly experiences = signal(experiences);
   readonly projects = signal(projects);

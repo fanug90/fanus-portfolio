@@ -1,35 +1,46 @@
 <section id="about" class="section section--split">
   <app-section-heading
     eyebrow="About"
-    title="Engineering judgment with product taste."
-    description="I enjoy building systems that make hard workflows feel simple: reliable APIs, maintainable frontends, and architecture that helps teams move without losing quality."
+    title="Senior full-stack engineer, Angular & Spring Boot specialist."
+    description="I design and ship production systems end to end — from PostgreSQL schema and Spring Boot service boundaries to typed, accessible Angular interfaces — with an emphasis on clean architecture and code teams can maintain long after I've moved on."
   />
 
-  <div class="about-grid" @fadeUp>
-    <div class="about-summary">
+  <div class="about-body fade-up-enter">
+    <div class="metric-row">
       <div class="metric">
         <strong>5+</strong>
-        <span>Years experience placeholder</span>
+        <span>Years in full-stack delivery</span>
       </div>
-      <p>
-        My work sits at the intersection of backend reliability and product-facing detail. I care about
-        clear module boundaries, readable domain logic, accessible interfaces, and deployment paths that
-        teams can trust.
-      </p>
-      <p>
-        I am especially drawn to scalable backend systems, clean architecture, and full-stack products
-        where a thoughtful API and a calm interface make each other stronger.
-      </p>
+      <div class="metric">
+        <strong>20+</strong>
+        <span>Angular &amp; Spring Boot systems shipped</span>
+      </div>
+      <div class="metric">
+        <strong>3</strong>
+        <span>Domains: fintech, SaaS, internal tooling</span>
+      </div>
     </div>
 
-    <ol class="compact-timeline" aria-label="Professional development timeline">
-      @for (item of timeline(); track item.label) {
-        <li>
-          <span>{{ item.label }}</span>
-          <h3>{{ item.title }}</h3>
-          <p>{{ item.description }}</p>
-        </li>
-      }
-    </ol>
+      <div class="about-summary">
+        <h3>How I work</h3>
+        <p [class.is-clamped]="!summaryExpanded()">
+          My core stack is Angular on the frontend and Spring Boot on the backend — I'm comfortable owning
+          a feature from database schema and REST/GraphQL contract through to a typed, reactive Angular UI.
+          I favor clean architecture, DDD-informed module boundaries, and dependency-injected services that
+          keep business rules independent of frameworks and delivery mechanisms. Day to day that means
+          designing Spring Boot services with clear layering, writing Angular applications with signals and
+          OnPush change detection for predictable performance, and treating testing, observability, and
+          CI/CD as part of the feature — not an afterthought.
+        </p>
+        <button
+          type="button"
+          class="timeline-toggle"
+          (click)="toggleSummary()"
+          [attr.aria-expanded]="summaryExpanded()"
+        >
+          {{ summaryExpanded() ? 'Show less' : 'Read more' }}
+        </button>
+      </div>
+
   </div>
 </section>
